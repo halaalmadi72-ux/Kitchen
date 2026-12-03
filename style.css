@@ -1,0 +1,8 @@
+/* TODO [VISUALS]: Replace temporary colors with final game assets. */
+.game-panel { -fx-background-color: #F1D5AA; -fx-border-color: #8B542B; -fx-border-width: 5; -fx-font-family: Verdana; }
+.game-title { -fx-background-color: #35451F; -fx-text-fill: #FFDDA1; -fx-font-size: 32px; -fx-font-weight: bold; -fx-padding: 15 65; -fx-border-color: #C89542; -fx-border-width: 3; }
+.game-panel .button { -fx-background-color: #35451F; -fx-text-fill: #FFDDA1; -fx-font-size: 16px; -fx-padding: 10 25; -fx-background-radius: 8; -fx-cursor: hand; }
+.game-panel .button:hover { -fx-background-color: #536333; }
+.game-panel .label { -fx-font-size: 16px; }
+.game-panel .game-title { -fx-font-size: 32px; }
+.game-panel .text-field { -fx-font-size: 16px; -fx-padding: 10; }
